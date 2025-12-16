@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Test User",
+      "email": "test@test.com"
+    },
+    {
+      "id": "9f75",
+      "email": "abc@123.com",
+      "fullName": "abc@123"
+    }
+  ],
+  "brands": [
+    {
+      "id": "1",
+      "name": "Bambu Lab"
+    },
+    {
+      "id": "2",
+      "name": "Overture"
+    },
+    {
+      "id": "3",
+      "name": "Sunlu"
+    },
+    {
+      "id": "4",
+      "name": "Hatchbox"
+    },
+    {
+      "id": "5",
+      "name": "Elegoo"
+    }
+  ],
+  "materials": [
+    {
+      "id": "1",
+      "type": "PLA"
+    },
+    {
+      "id": "2",
+      "type": "PETG"
+    },
+    {
+      "id": "3",
+      "type": "ABS"
+    },
+    {
+      "id": "4",
+      "type": "ASA"
+    },
+    {
+      "id": "5",
+      "type": "TPU"
+    }
+  ],
+  "filaments": [
+    {
+      "userId": "1",
+      "brandId": 3,
+      "materialId": 1,
+      "color": "Green",
+      "weightRemaining": 1000,
+      "id": "b7e9"
+    }
+  ]
+}
